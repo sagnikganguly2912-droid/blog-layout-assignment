@@ -1,0 +1,51 @@
+article{
+    display: inline-block;    
+    overflow: scroll;   
+    height: 400px;
+    width: 290px;
+    margin: 50px;
+    padding: 50px;
+    border: 2px solid red;
+}
+
+img{
+    height: 200px;
+    width: 290px;
+    
+    object-fit: cover;
+}
+
+header{
+   text-align: center;
+}
+
+h3{
+    text-align: center;
+}
+
+.hollowknight{
+    background-color: black;
+    color: white;
+}
+
+.batman{
+    background-color: black;
+    color: grey;
+}
+
+.ac{
+    background-color: black;
+    color: gold;
+}
+
+footer{
+    background-color: black;
+    color: aliceblue;
+    border: 2px solid red;
+    padding: 20px;
+}
+
+a{
+    display: inline-block;
+    margin-top: 5px;
+}
